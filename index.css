@@ -1,0 +1,86 @@
+:root{
+  --glass: rgba(255,255,255,0.92);
+  --muted: #6c757d;
+}
+
+body {
+  background: #8db7e1;
+  min-height: 100vh;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #111;
+}
+
+.app-bg {
+  min-height: 100vh;
+  padding: 28px;
+}
+
+.panel {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,255,255,0.90));
+  padding: 22px;
+  min-height: 560px;
+}
+
+.main-panel {
+  background: rgba(250,250,252,0.96);
+  padding: 22px;
+  min-height: 560px;
+}
+
+.temp-large {
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.card-ghost {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  padding: 18px;
+}
+
+.hour-card {
+  border-radius: 12px;
+  background: white;
+  padding: 10px;
+  text-align: center;
+  min-width: 92px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.day-card {
+  border-radius: 12px;
+  background: white;
+  padding: 12px;
+  text-align: center;
+  min-width: 110px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.highlight-card {
+  border-radius: 12px;
+  background: white;
+  padding: 16px;
+  min-height: 110px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.small-muted { color: var(--muted); font-size: 13px; }
+
+.bg-cover {
+  background-size: cover;
+  background-position: center;
+}
+
+/* responsive tweaks */
+@media (max-width: 992px) {
+  .temp-large { font-size: 48px; }
+  .sidebar { min-height: auto; }
+  .main-panel { min-height: auto; }
+}
